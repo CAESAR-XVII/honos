@@ -1,0 +1,6 @@
+{
+  "name": "HONOS ET ONUS — Roma, 63 a.C.",
+  "description": "RPG storico 2D in pixel art sull'edilità curule nella tarda Repubblica romana (63 a.C.), progettato per il primo anno di liceo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
